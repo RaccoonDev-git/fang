@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# Data
+uploads/
+vector_db/
+*.db
+*.sqlite
+
+# Android build
+android/.gradle/
+android/app/build/
+android/build/
+android/capacitor-cordova-android-plugins/build/
+android/capacitor-android/build/
+android/capacitor-camera/build/
+android/capacitor-filesystem/build/
+android/capacitor-local-notifications/build/
+android/capacitor-share/build/
+
+# Models (large files)
+models/
+paraphrase-MiniLM-L3-v2/
+
+# Datasets (large files)
+datasets/
+诈骗语料库/
+进阶语料/
+TelescamDataCrime-main/
+
+# Test files
+*.mp3
+*.wav
+test_*.py
+
+# Other
+*.png
+*.jpg
+*.jpeg
+*.xml
+参考资料/
+使用指导书.md
+使用说明.txt
+更新说明.md
+快速启动指南.md
+start.ps1
+启动.bat

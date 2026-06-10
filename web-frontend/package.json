@@ -1,0 +1,38 @@
+{
+  "name": "anti-fraud-web",
+  "version": "1.0.0",
+  "description": "多模态反诈智能体系统 - Web体验版",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint",
+    "cap:init": "npx cap init anti-fraud-app com.antifraud.app --web-dir dist",
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync",
+    "cap:open:android": "npx cap open android",
+    "mobile:build": "npm run build && npx cap sync && npx cap open android"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.4",
+    "pinia": "^2.1.6",
+    "axios": "^1.5.0",
+    "element-plus": "^2.3.14",
+    "@element-plus/icons-vue": "^2.1.0",
+    "echarts": "^5.4.3",
+    "vue-echarts": "^6.6.1",
+    "@capacitor/core": "^5.0.0",
+    "@capacitor/cli": "^5.0.0",
+    "@capacitor/android": "^5.0.0",
+    "@capacitor/camera": "^5.0.0",
+    "@capacitor/filesystem": "^5.0.0",
+    "@capacitor/local-notifications": "^5.0.0",
+    "@capacitor/share": "^5.0.0"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-eslint": "^5.0.8",
+    "@vue/cli-service": "^5.0.8",
+    "eslint": "^8.47.0",
+    "eslint-plugin-vue": "^9.17.0"
+  }
+}
